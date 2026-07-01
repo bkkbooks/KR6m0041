@@ -1,0 +1,365 @@
+canonical_identifier: bkk:krp/KR6m0041/v1
+canonical_location: https://kanripo.org/bkk/KR6m0041/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 肇論疏
+  identifiers:
+    alt_id:
+    - X54n0866
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X54/X54n0866.xml
+    old_id: X54n0866
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6m0041_000.yaml, hash: 'sha256:f61cfae6a24e3d8ae6ebb04fe7d5ac5873256abe0d1d1f8ede2932ef86392e3f'}
+  - {seq: 1, filename: KR6m0041_001.yaml, hash: 'sha256:91a75b9b448e8241fef9fea9e6a4af8294d55bd0292eae70b00b54b5c68c1099'}
+  - {seq: 2, filename: KR6m0041_002.yaml, hash: 'sha256:03ae59277ea37ea3447203a821e2ca6926940cc1b091b76b55d0fae0edd545b3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6m0041_000.markers.yaml, hash: 'sha256:42425dd65865a375740eea641584a21310626039b61ef756f705156d7dfcd595'}
+  - {seq: 1, role: markers, filename: assets/KR6m0041_001.markers.yaml, hash: 'sha256:542a045be1c28eb3587b86f628862b6cb604b29fbfa480fb2a224384d57cb31e'}
+  - {seq: 2, role: markers, filename: assets/KR6m0041_002.markers.yaml, hash: 'sha256:d8c7667fba786c69d794823816cc3e2e98f031715a982a66da93b032a8748f12'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6m0041_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 肇論疏目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 24674
+  label: 肇論疏卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 涅槃無名論義記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-2
+    span:
+    - body
+    - 0
+    - 0
+  label: 表上秦主姚興
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-3
+    span:
+    - body
+    - 3670
+    - 3670
+  label: 演開宗第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-4
+    span:
+    - body
+    - 6496
+    - 6496
+  label: 折竅體第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-5
+    span:
+    - body
+    - 8268
+    - 8268
+  label: 演位體第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-6
+    span:
+    - body
+    - 12695
+    - 12695
+  label: 折徵出第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-7
+    span:
+    - body
+    - 13133
+    - 13133
+  label: 演超境第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-8
+    span:
+    - body
+    - 13957
+    - 13957
+  label: 折幾玄第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-9
+    span:
+    - body
+    - 14126
+    - 14126
+  label: 演妙存第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-10
+    span:
+    - body
+    - 15705
+    - 15705
+  label: 折難差第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-11
+    span:
+    - body
+    - 15842
+    - 15842
+  label: 演弁差第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-12
+    span:
+    - body
+    - 16553
+    - 16553
+  label: 折責異第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-13
+    span:
+    - body
+    - 16708
+    - 16708
+  label: 演會異第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-14
+    span:
+    - body
+    - 16983
+    - 16983
+  label: 折詰漸第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-15
+    span:
+    - body
+    - 17574
+    - 17574
+  label: 演明漸第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-16
+    span:
+    - body
+    - 17827
+    - 17827
+  label: 折幾動第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-17
+    span:
+    - body
+    - 18322
+    - 18322
+  label: 演動寂第十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-18
+    span:
+    - body
+    - 19507
+    - 19507
+  label: 折窮源第十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-19
+    span:
+    - body
+    - 19585
+    - 19585
+  label: 演通古第十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-20
+    span:
+    - body
+    - 20154
+    - 20154
+  label: 折𦒱得第十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-21
+    span:
+    - body
+    - 20267
+    - 20267
+  label: 演玄得第十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0041_X_001-mulu-22
+    span:
+    - body
+    - 21456
+    - 21456
+  label: 不真空論
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0041_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 18827
+  label: 般若無知論義私記卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0041_X_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 般若無知論義私記
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0041_X_002-mulu-2
+    span:
+    - body
+    - 0
+    - 0
+  label: 辨體相第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0041_X_002-mulu-3
+    span:
+    - body
+    - 868
+    - 868
+  label: 波若翻不翻第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0041_X_002-mulu-4
+    span:
+    - body
+    - 1243
+    - 1243
+  label: 波若無知第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0041_X_002-mulu-5
+    span:
+    - body
+    - 1738
+    - 1738
+  label: 釋文第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0041_X_002-mulu-6
+    span:
+    - body
+    - 9096
+    - 9096
+  label: 隱士劉遺民書問無知論
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0041_X_002-mulu-7
+    span:
+    - body
+    - 10748
+    - 10748
+  label: 又肇法師答劉隱士書
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0041_X_002-mulu-8
+    span:
+    - body
+    - 15674
+    - 15674
+  label: 物不遷論
+  type: mulu
+  level: 1
+hash: sha256:1b495ca95ed82231531c41a94f09fcf1aaec2a6ef4413894b1bf978fb05e2297
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

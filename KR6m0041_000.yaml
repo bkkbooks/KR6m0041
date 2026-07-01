@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6m0041/x/v1/juan/0
+seq: 0
+front:
+  text: 肇論疏目次卷上涅槃無名論義記上表上秦主姚興演開宗第一折竅體第一演位體第二折徵出第二演超境第三折幾玄第三演妙存第四折難差第四演辨差第五折責異第五演會異第六折詰漸第六演明漸第七折幾動第七演動寂第八折窮源第八演通古第九折考得第九演玄得第十不真空論卷中般若無知論義私記下辨體相第一般若翻不翻第二般若無知第三釋文第四有九問答隱士劉遺民書問無知論肇法師答劉隱士書物不遷論肇論疏目次終
+  hash: sha256:50d7d706d50799567a531a4a4c0f24744c072bc7e3e9b3d48383f44ddf7f24f5
+  markers:
+  - {type: 其他, offset: 0, content: 肇論疏目次, id: KR6m0041_X_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 肇論疏
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X54/X54n0866.xml
+    old_id: X54n0866
+hash: sha256:f61cfae6a24e3d8ae6ebb04fe7d5ac5873256abe0d1d1f8ede2932ef86392e3f
