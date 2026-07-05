@@ -100,7 +100,6 @@ markers:
   - {type: line-break, offset: 131, content: '', id: KR6m0041_X_000-0833b01, ed: R096, 'n': 0833b01}
   - {type: xml-element, offset: 131, content: '', id: KR6m0041_X_000-bkkxmlele7, name: list, role: open, attrs: {rend: no-marker}}
   - {type: xml-element, offset: 131, content: '', id: itemX54p0042c2201, name: item, role: open, attrs: {'xml:id': itemX54p0042c2201}}
-  - {type: substitution, offset: 131, original: 辯, replacement: 辨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4109}}
   - {type: xml-element, offset: 136, content: '', id: itemX54p0042c2201_end, name: item, role: close, attrs: {'xml:id': itemX54p0042c2201}}
   - {type: xml-element, offset: 136, content: '', id: itemX54p0042c2206, name: item, role: open, attrs: {'xml:id': itemX54p0042c2206}}
   - {type: xml-element, offset: 143, content: '', id: itemX54p0042c2206_end, name: item, role: close, attrs: {'xml:id': itemX54p0042c2206}}
@@ -154,4 +153,4 @@ markers:
   - {type: line-break, offset: 185, content: '', id: KR6m0041_X_000-0833b09, ed: R096, 'n': 0833b09}
   body: []
   back: []
-hash: sha256:42425dd65865a375740eea641584a21310626039b61ef756f705156d7dfcd595
+hash: sha256:92316ca6ec7f037197a4bd3393afda1bc6db80f2599f020cc7f04d81c006e27e
