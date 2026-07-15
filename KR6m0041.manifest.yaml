@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6m0041/v1
 canonical_location: https://kanripo.org/bkk/KR6m0041/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 肇論疏
   identifiers:
@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6m0041_000.yaml, hash: 'sha256:ac31b5c4977da66803cf12f838b057696987662013d8231aa23adfaab2d7d4fc'}
-  - {seq: 1, filename: KR6m0041_001.yaml, hash: 'sha256:eec903ab6c9aa98329211a057254d13f93fee65ca8c226ad2abbbb381fcd0f92'}
-  - {seq: 2, filename: KR6m0041_002.yaml, hash: 'sha256:b33532ef02f5e3fa0d248fa4386a3744e531efb2d756157759d0ca93dbaf3d81'}
+  - {seq: 0, filename: KR6m0041_000.yaml, hash: 'sha256:f61cfae6a24e3d8ae6ebb04fe7d5ac5873256abe0d1d1f8ede2932ef86392e3f'}
+  - {seq: 1, filename: KR6m0041_001.yaml, hash: 'sha256:b47e92d47c2efe41ba696275899bbcc24ca392f14f1ed95ede510e85423f45a4'}
+  - {seq: 2, filename: KR6m0041_002.yaml, hash: 'sha256:72850bb01a2298c6e237e87b78268123ceabfeb82736ac2b26b46bb178204f2e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6m0041_000.markers.yaml, hash: 'sha256:92316ca6ec7f037197a4bd3393afda1bc6db80f2599f020cc7f04d81c006e27e'}
-  - {seq: 1, role: markers, filename: assets/KR6m0041_001.markers.yaml, hash: 'sha256:ea9b87f0e539686baee7bf6fdf162d6b52d1e287d5405caea7993ccfc8539893'}
-  - {seq: 2, role: markers, filename: assets/KR6m0041_002.markers.yaml, hash: 'sha256:721deef9d1fac10a3b5560de26c70ab98e308290f0f7906436b44b7967613abb'}
+  - {seq: 0, role: markers, filename: assets/KR6m0041_000.markers.yaml, hash: 'sha256:1f440bf8a3b1728baa40b70018fd996c1628410df38488f5ef69ae0bd07c77c6'}
+  - {seq: 1, role: markers, filename: assets/KR6m0041_001.markers.yaml, hash: 'sha256:754be53ffdbd9821fcb8197258f2cda270e1ecd33aaab5445fdc21557242d83b'}
+  - {seq: 2, role: markers, filename: assets/KR6m0041_002.markers.yaml, hash: 'sha256:b15ee005777478b607ce299cb40cbb625af676edff9db979b24fa4aa02caa7ae'}
 table_of_contents:
 - ref:
     seq: 0
@@ -359,4 +359,7 @@ table_of_contents:
   label: 物不遷論
   type: mulu
   level: 1
-hash: sha256:0ed428be9ac8e085f524d1743627c5014454d92f9d39ccb2b561ae1250c7bd6e
+hash: sha256:09945bb30e6b48e3b8d1efb5f1fd19e5f912c830897d874fca8e0a0bf5c7b552
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
